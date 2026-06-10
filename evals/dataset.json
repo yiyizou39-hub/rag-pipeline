@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is Constitutional AI and how does it work?",
+    "reference_answer": "Constitutional AI is a method developed by Anthropic for training AI systems to be helpful, harmless, and honest using a set of guiding principles. It works by having the model critique and revise its own outputs based on those principles."
+  },
+  {
+    "question": "What techniques does Anthropic use to align language models?",
+    "reference_answer": "Anthropic uses techniques including RLHF (reinforcement learning from human feedback), Constitutional AI, and red-teaming to align language models toward safe and helpful behavior."
+  },
+  {
+    "question": "How does scaling affect language model capabilities?",
+    "reference_answer": "Larger models trained on more data generally exhibit stronger capabilities, including emergent abilities that do not appear in smaller models, as demonstrated by scaling laws research."
+  }
+]
