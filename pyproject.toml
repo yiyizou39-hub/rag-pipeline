@@ -16,6 +16,13 @@ dependencies = [
     "numpy>=2.0.0",
 ]
 
+[tool.uv]
+package = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
 [project.scripts]
 ingest = "src.pipeline:ingest_cli"
 ask = "src.pipeline:ask_cli"
